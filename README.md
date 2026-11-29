@@ -6,9 +6,8 @@
 
 ---
 
-## Integrantes
-
 | Nome Completo | RM |
+
 | César Augusto da Silva Castelo Branco Coelho Filho | RM565273 |
 ---
 
