@@ -1,0 +1,40 @@
+=================================================================
+RELATÓRIO DE MONITORAMENTO AMBIENTAL (SIMULAÇÃO)
+=================================================================
+Ambiente analisado: Biblioteca / Sala de Estudos Universitária
+Quantidade de leituras realizadas: 3
+
+LIMITES DE REFERÊNCIA ADOTADOS:
+- Temperatura: 18.0 °C a 25.0 °C (NR-17)
+- Luminosidade: 500.0 lux a 750.0 lux (ABNT NBR ISO/CIE 8995-1)
+- Ruído: até 45.0 dB (ABNT NBR 10152)
+
+ESTATÍSTICAS DO PERÍODO:
+- Temperatura (°C)  -> Média: 22.00 | Máximo: 28.00 | Mínimo: 16.00
+- Luminosidade (lux)-> Média: 550.00 | Máximo: 650.00 | Mínimo: 400.00
+- Ruído (dB)*       -> Média: 45.67 | Máximo: 55.00 | Mínimo: 40.00
+  *Nota: A média de ruído representa uma estatística descritiva simplificada
+   (média aritmética dos valores informados), não configurando nível sonoro
+   equivalente ou avaliação de exposição acústica.
+
+OCORRÊNCIAS CRÍTICAS:
+- Temperatura fora da faixa: 2
+- Luminosidade fora da faixa: 1
+- Ruído acima do limite: 1
+- Total de leituras com pelo menos uma condição crítica: 2 de 3
+- Percentual de leituras críticas: 66.67%
+
+CLASSIFICAÇÃO GERAL:
+Estado geral: condições ambientais de atenção, com frequência de ocorrências acima do critério estabelecido
+
+ALERTAS REGISTRADOS:
+- Leitura 2: Temperatura fora da faixa de conforto definida
+- Leitura 3: Temperatura fora da faixa de conforto definida
+- Leitura 3: Iluminação fora da faixa de referência adotada
+- Leitura 3: Ruído acima do limite definido. Possível desconforto auditivo
+
+OBSERVAÇÃO:
+Este resultado refere-se a uma simulação baseada nos critérios operacionais
+adotados pelo grupo. Não representa certificação de acessibilidade nem
+substitui uma avaliação técnica profissional do espaço.
+=================================================================
